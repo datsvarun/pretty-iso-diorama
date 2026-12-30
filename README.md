@@ -4,7 +4,7 @@
 
 **The whole world as a pretty cute tiny diorama model.**
 
-[**▶ Open the diorama**](https://datsvarun.github.io/pretty-iso-diorama/)
+**Live Link:**[**https://datsvarun.github.io/pretty-iso-diorama/**](https://datsvarun.github.io/pretty-iso-diorama/)
 
 [![Kharghar, Mumbai, Satara, Innsbruck and Bengaluru as animated isometric dioramas](diorama.gif)](https://datsvarun.github.io/pretty-iso-diorama/)
 

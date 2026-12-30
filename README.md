@@ -1,14 +1,12 @@
 <div align="center">
+  
+# Pretty Little Diorama
 
-# pretty iso diorama
+The whole world as a pretty cute tiny diorama model.
 
-**The whole world as a pretty cute tiny diorama model.**
+**Live Link:** https://datsvarun.github.io/pretty-little-diorama/
 
-**Live Link:**[**https://datsvarun.github.io/pretty-iso-diorama/**](https://datsvarun.github.io/pretty-iso-diorama/)
-
-[![Kharghar, Mumbai, Satara, Innsbruck and Bengaluru as animated isometric dioramas](diorama.gif)](https://datsvarun.github.io/pretty-iso-diorama/)
-
-</div>
+[![Kharghar, Mumbai, Satara, Innsbruck and Bengaluru as animated isometric dioramas](diorama.gif)](https://datsvarun.github.io/pretty-little-diorama/)
 
 This started as a fun cartography project: prints for the office wall. Then it turned into a live, cute little diorama kinda thing. Now it works for the entire world.
 
@@ -17,7 +15,7 @@ Search for a place and it builds itself: terrain, buildings, streets, flyovers, 
 ## Jump in
 
 | Place | What to look for |
-|---|---|
+| --- | --- |
 | [Kharghar, Navi Mumbai](https://datsvarun.github.io/pretty-iso-diorama/#19.0425/73.0718/300) | The metro viaduct, and trains stopping at stations |
 | [Kalanagar, Mumbai](https://datsvarun.github.io/pretty-iso-diorama/#19.0540/72.8480/520) | Flyovers curling over the Mithi river |
 | [Silk Board, Bengaluru](https://datsvarun.github.io/pretty-iso-diorama/#12.9172/77.6229/480) | The famous junction, minus the honking |
@@ -27,28 +25,26 @@ There may also be a button in there you should definitely not press.
 
 ## Run it yourself
 
-It is one HTML file. Download and open in a browser.
-Save as a PNG, PDF, make any place your wallpaper.
-Maybe find a way to make it your live wallpaper.
+It is one HTML file. Download and open in a browser. Save as a PNG, PDF, make any place your wallpaper. Maybe find a way to make it your live wallpaper.
 
 ```bash
 git clone https://github.com/datsvarun/pretty-iso-diorama.git
 ```
 
-Open `index.html` in a recent desktop browser. You need an internet connection for the map data. If it runs slowly, choose **Low fidelity** under ***i***.
+Open `index.html` in a recent desktop browser. You need an internet connection for the map data. If it runs slowly, choose **Low** fidelity under ***i***.
 
-Built with [three.js](https://threejs.org), [pbf](https://github.com/mapbox/pbf), [vector-tile](https://github.com/mapbox/vector-tile-js) and [earcut](https://github.com/mapbox/earcut).
+Built with [three.js](https://threejs.org/), [pbf](https://github.com/mapbox/pbf), [vector-tile](https://github.com/mapbox/vector-tile-js) and [earcut](https://github.com/mapbox/earcut).
 
 ## Where the data comes from
 
 | Data | Source |
-|---|---|
-| Streets, water, land use, buildings | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, through [OpenFreeMap](https://openfreemap.org) and [OpenMapTiles](https://openmaptiles.org) |
+| --- | --- |
+| Streets, water, land use, buildings | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, through [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/) |
 | Terrain | [Mapterhorn](https://mapterhorn.com/attribution/) |
-| Extra buildings and land use in India | Google Open Buildings, AMRUT and Bhuvan, through [Indian Open Maps](https://indianopenmaps.com) |
-| Power lines and wind turbines | OpenStreetMap, through [Overpass](https://overpass-api.de) |
-| Place search and names | [Nominatim](https://nominatim.openstreetmap.org) |
-| Weather | [Open-Meteo](https://open-meteo.com) |
+| Extra buildings and land use in India | Google Open Buildings, AMRUT and Bhuvan, through [Indian Open Maps](https://indianopenmaps.com/) |
+| Power lines and wind turbines | OpenStreetMap, through [Overpass](https://overpass-api.de/) |
+| Place search and names | [Nominatim](https://nominatim.openstreetmap.org/) |
+| Weather | [Open-Meteo](https://open-meteo.com/) |
 
 These are free, shared services run by generous people. Your browser contacts them directly, so please be gentle. Power lines go missing now and then when Overpass is busy.
 
@@ -60,7 +56,7 @@ These are free, shared services run by generous people. Your browser contacts th
 
 ## Licence
 
-The code is under the [MIT License](LICENSE). Use it, change it, ship it. Just keep the copyright notice.
+The code is under the [MIT License](https://github.com/datsvarun/pretty-iso-diorama/blob/main/LICENSE). Use it, change it, ship it. Just keep the copyright notice.
 
 That covers this project's own code only. The map data, the libraries and the built-in [Open Sans](https://fonts.google.com/specimen/Open+Sans) font (SIL Open Font License) keep their own licences, so keep the credits on the map.
 
